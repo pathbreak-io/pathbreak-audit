@@ -56,7 +56,7 @@ This runs against a bundled example account so you can see the output immediatel
 
 ## Run it against your account
 
-Use any AWS credentials with read access to IAM. The AWS managed policies `SecurityAudit` or `ViewOnlyAccess` both cover it:
+Use any AWS credentials with read access to IAM. The AWS managed policy `SecurityAudit` covers it (`ViewOnlyAccess` is not enough: it omits the `iam:Get*` policy-document reads the tool needs, so a scan under it can miss grants):
 
 ```sh
 pathbreak-audit --profile my-profile
@@ -102,10 +102,9 @@ Treat the output as a prioritized starting point for tightening IAM, not a finis
 
 ## Permissions needed
 
-Read-only IAM and STS. Either of these AWS managed policies is enough:
+Read-only IAM and STS. The AWS managed policy `SecurityAudit` is enough. Do not use `ViewOnlyAccess`: it lacks `iam:GetPolicy`, `iam:GetPolicyVersion`, `iam:GetRolePolicy`, `iam:GetUserPolicy` and `iam:GetGroupPolicy`, which the collector reads, so a scan under it can list principals and still miss their grants.
 
 - `SecurityAudit`
-- `ViewOnlyAccess`
 
 ## Privacy
 
