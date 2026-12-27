@@ -7,4 +7,4 @@ principals hold dangerous permissions and toxic combinations, with the least-pri
 fix for each. It does not reach into your account beyond reading IAM.
 """
 
-__version__ = "0.1.0"
+__version__ = "0.1.1"

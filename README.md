@@ -4,7 +4,7 @@
 
 <h1 align="center">pathbreak-audit</h1>
 
-<p align="center">See the abusable IAM permissions your principals hold, so you can tighten them before an attacker does.</p>
+<p align="center">Find AWS IAM privilege escalation permissions held by the roles and users in your account, with the fix for each.</p>
 
 <p align="center">
   <a href="https://pypi.org/project/pathbreak-audit/"><img src="https://img.shields.io/pypi/v/pathbreak-audit.svg?color=8b5cf6" alt="PyPI"></a>

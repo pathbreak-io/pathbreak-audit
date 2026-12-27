@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "pathbreak-audit"
-version = "0.1.0"
-description = "See the abusable IAM permissions your principals hold, so you can tighten them before an attacker does. A read-only tool for defenders, from the team behind Pathbreak."
+version = "0.1.1"
+description = "Find AWS IAM privilege escalation permissions held by the roles and users in your account. A free, read-only CLI for defenders, with the fix for each finding, from the team behind Pathbreak."
 readme = "README.md"
 requires-python = ">=3.8"
 license = { text = "MIT" }

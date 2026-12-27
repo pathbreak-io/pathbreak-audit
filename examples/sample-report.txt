@@ -1,6 +1,6 @@
 PATHBREAK   AWS IAM exposure, for defenders
 
-v0.1.0   https://pathbreak.io
+v0.1.1   https://pathbreak.io
 
 Account: 123456789012  (example data)
 Scanned 7 principals. 4 hold abusable permissions (6 direct, 3 toxic combinations).
