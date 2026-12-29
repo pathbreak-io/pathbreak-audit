@@ -7,7 +7,8 @@ beyond IAM. Minimum permissions to run:
   iam:ListAttachedGroupPolicies, iam:ListGroupPolicies, iam:GetGroupPolicy,
   iam:ListAttachedRolePolicies, iam:ListRolePolicies, iam:GetRolePolicy,
   iam:GetPolicy, iam:GetPolicyVersion
-(The AWS managed policies SecurityAudit or ViewOnlyAccess both cover these.)
+(The AWS managed policy SecurityAudit covers these. ViewOnlyAccess does not: it lacks the
+iam:Get* reads, so a scan under it can miss grants.)
 """
 import sys
 
